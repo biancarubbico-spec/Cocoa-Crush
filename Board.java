@@ -1,7 +1,7 @@
 public class Board{
     private HotCocoa[][] board;
-    private static int rows = 7;
-    private static int cols = 7;
+    private static int rows = 6;
+    private static int cols = 6;
 
     public Board(int rows, int cols){
         this.board = new HotCocoa[rows][cols];
