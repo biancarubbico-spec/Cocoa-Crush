@@ -26,7 +26,7 @@ public class CocoaCrushGame{
         // Move to the next customer in the game
     }
 
-    public void isGameOver(){
+    public boolean isGameOver(){
         // Check if the game is over
     }
 
